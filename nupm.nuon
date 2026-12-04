@@ -1,0 +1,7 @@
+{
+    name: pstree
+    type: module
+    version: "0.1.0"
+    description: "Hierarchical process tree built on Nushell's structured ps data"
+    license: "MIT"
+}
